@@ -18,12 +18,7 @@
   <!-- Главное фото -->
   <div class="photo-frame">
     <div class="photo-placeholder">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-        <rect x="3" y="3" width="18" height="18" rx="3"/>
-        <circle cx="8.5" cy="8.5" r="1.5"/>
-        <path d="M21 15l-5-5L5 21"/>
-      </svg>
-      <span>Фото Жансель</span>
+      <img src="img/first.jpeg" alt="">
     </div>
     <div class="photo-tag">Жансель · Актобе · 14 лет</div>
   </div>
@@ -43,43 +38,18 @@
 
   <div class="story-text">
     <p>Сейчас я рядом с Жансель. Ей 14 лет. Она из Актобе. Она очень <strong>светлая девочка</strong> — любит общаться, смеяться. Мечтает гулять с друзьями, ходить в школу, жить как все подростки.</p>
-    <p>Но сейчас ей тяжело даже просто идти. У Жансель серьёзная проблема с тазобедренными суставами. Из-за этого каждый шаг даётся с болью. Иногда она вообще не может ходить. Поэтому большую часть времени она проводит дома.</p>
+    <p>Но сейчас ей тяжело даже просто идти. Из-за этого каждый шаг даётся с болью. Иногда она вообще не может ходить. Поэтому большую часть времени она проводит дома.</p>
   </div>
 
-  <div class="pull-quote">
-    «Представьте, что вы хотите выйти на улицу, но ваше тело не даёт вам этого сделать. Вот так живёт Жансель.»
+  <div class="diagnosis-badge">
+    <span class="diag-label">Диагноз</span>
+    <span class="diag-name">Вальгусная деформация тазобедренных суставов</span>
   </div>
 
-  <!-- Фото-сетка -->
-  <div class="photo-grid">
-    <div class="photo-grid-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-        <rect x="3" y="3" width="18" height="18" rx="3"/>
-        <circle cx="8.5" cy="8.5" r="1.5"/>
-        <path d="M21 15l-5-5L5 21"/>
-      </svg>
-      <span>Фото</span>
-    </div>
-    <div class="photo-grid-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-        <rect x="3" y="3" width="18" height="18" rx="3"/>
-        <circle cx="8.5" cy="8.5" r="1.5"/>
-        <path d="M21 15l-5-5L5 21"/>
-      </svg>
-      <span>Фото</span>
-    </div>
-  </div>
-
-  <div class="story-text">
-    <p>Но у неё есть <strong>шанс</strong>. Врачи в США готовы провести операцию. После неё Жансель сможет ходить. Сможет вернуться к обычной жизни. Сможет найти друзей и снова почувствовать свободу.</p>
-    <p>Нам нужно собрать <strong>30 000 000 тенге</strong> как можно скорее. Каждая копейка важна. Даже репост этого поста — это уже помощь.</p>
-  </div>
 </section>
 
-<div class="divider"></div>
-
 <!-- ── ПРОГРЕСС И ДОНАТ ── -->
-<div style="padding: 0 16px; max-width: 720px; margin: 0 auto;">
+<div style="padding: 0 16px; max-width: 720px; margin: 0 auto 0;">
   <div class="progress-block">
     <p class="progress-label">Сбор средств</p>
     <h2 class="progress-title">Помогите Жансель<br>сделать первый шаг <span class="heart-icon">🙏</span></h2>
@@ -116,21 +86,8 @@
         <input id="customInput" type="number" placeholder="Введите сумму в тенге" oninput="updateCustom(this.value)">
       </div>
 
-      <!-- Кнопка Kaspi -->
-      <a id="kaspiBtn" href="https://kaspi.kz/transfers/send/?phone=87014329445" target="_blank" class="kaspi-big-btn">
-        <div class="kaspi-icon">K</div>
-        <span id="kaspiBtnText">Перевести через Kaspi</span>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:auto;opacity:0.7">
-          <path d="M5 12h14M12 5l7 7-7 7"/>
-        </svg>
-      </a>
-
-      <!-- Разделитель -->
-      <div style="display:flex;align-items:center;gap:10px;margin:16px 0;">
-        <div style="flex:1;height:1px;background:rgba(255,255,255,0.1)"></div>
-        <span style="font-size:0.75rem;color:rgba(255,255,255,0.3)">или вручную</span>
-        <div style="flex:1;height:1px;background:rgba(255,255,255,0.1)"></div>
-      </div>
+      <!-- Реквизиты -->
+      <p style="font-size:0.78rem;color:rgba(255,255,255,0.5);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">Реквизиты</p>
 
       <!-- Номер карты -->
       <div class="kaspi-row" onclick="copyText('4400430292527204', 'Номер карты скопирован!')">
@@ -152,12 +109,52 @@
         <button class="copy-btn">Копировать</button>
       </div>
 
+      <!-- Разделитель -->
+      <div style="display:flex;align-items:center;gap:10px;margin:20px 0 16px;">
+        <div style="flex:1;height:1px;background:rgba(255,255,255,0.1)"></div>
+        <span style="font-size:0.75rem;color:rgba(255,255,255,0.3)">или перевести через приложение</span>
+        <div style="flex:1;height:1px;background:rgba(255,255,255,0.1)"></div>
+      </div>
+
+      <!-- Кнопка Kaspi -->
+      <a id="kaspiBtn" href="https://kaspi.kz/transfers/send/?phone=87014329445" target="_blank" class="kaspi-big-btn">
+        <div class="kaspi-icon">K</div>
+        <span id="kaspiBtnText">Перевести через Kaspi</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:auto;opacity:0.7">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+
       <p class="donate-note">
         Получатель: <strong style="color:rgba(255,255,255,0.7)">Асель (мама Жансель)</strong> · Любая сумма важна · Спасибо вам 🤍
       </p>
     </div>
   </div>
 </div>
+
+<div class="divider"></div>
+
+<!-- ── ПРОДОЛЖЕНИЕ ИСТОРИИ ── -->
+<section class="section" style="padding-top: 0;">
+  <div class="pull-quote">
+    «Представьте, что вы хотите выйти на улицу, но ваше тело не даёт вам этого сделать. Вот так живёт Жансель.»
+  </div>
+
+  <!-- Фото-сетка -->
+  <div class="photo-grid">
+    <div class="photo-grid-item">
+      <img src="img/second.jpeg" alt="">
+    </div>
+    <div class="photo-grid-item">
+      <img src="img/third.jpeg" alt="">
+    </div>
+  </div>
+
+  <div class="story-text">
+    <p>Но у неё есть <strong>шанс</strong>. Врачи в США готовы провести операцию. После неё Жансель сможет ходить. Сможет вернуться к обычной жизни. Сможет найти друзей и снова почувствовать свободу.</p>
+    <p>Нам нужно собрать <strong>30 000 000 тенге</strong> как можно скорее. Каждая копейка важна. Даже репост этого поста — это уже помощь.</p>
+  </div>
+</section>
 
 <!-- ── РЕПОСТ ── -->
 <div class="share-section" style="padding-top: 60px;">
