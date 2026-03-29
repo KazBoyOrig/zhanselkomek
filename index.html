@@ -77,13 +77,10 @@
       <!-- Выбор суммы -->
       <p style="font-size:0.78rem;color:rgba(255,255,255,0.5);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">Выберите сумму</p>
       <div class="amount-pills">
-        <button class="pill" onclick="selectAmount(1000)">1 000 ₸</button>
-        <button class="pill" onclick="selectAmount(5000)">5 000 ₸</button>
-        <button class="pill" onclick="selectAmount(10000)">10 000 ₸</button>
-        <button class="pill pill-other" onclick="selectCustom()">Другая сумма</button>
-      </div>
-      <div id="customWrap" style="display:none; margin-bottom:16px;">
-        <input id="customInput" type="number" placeholder="Введите сумму в тенге" oninput="updateCustom(this.value)">
+        <a href="https://kaspi.kz/transfers/send/?phone=87014329445"><button class="pill" onclick="selectAmount(1000)">1 000 ₸</button></a>
+        <a href="https://kaspi.kz/transfers/send/?phone=87014329445"><button class="pill" onclick="selectAmount(5000)">5 000 ₸</button></a>
+        <a href="https://kaspi.kz/transfers/send/?phone=87014329445"><button class="pill" onclick="selectAmount(10000)">10 000 ₸</button></a>
+        <a href="https://kaspi.kz/transfers/send/?phone=87014329445"><button class="pill pill-other" onclick="selectCustom()">Другая сумма</button></a>
       </div>
 
       <!-- Реквизиты -->
@@ -108,27 +105,6 @@
         </div>
         <button class="copy-btn">Копировать</button>
       </div>
-
-      <!-- Разделитель -->
-      <div style="display:flex;align-items:center;gap:10px;margin:20px 0 16px;">
-        <div style="flex:1;height:1px;background:rgba(255,255,255,0.1)"></div>
-        <span style="font-size:0.75rem;color:rgba(255,255,255,0.3)">или перевести через приложение</span>
-        <div style="flex:1;height:1px;background:rgba(255,255,255,0.1)"></div>
-      </div>
-
-      <!-- Кнопка Kaspi -->
-      <a id="kaspiBtn" href="https://kaspi.kz/transfers/send/?phone=87014329445" target="_blank" class="kaspi-big-btn">
-        <div class="kaspi-icon">K</div>
-        <span id="kaspiBtnText">Перевести через Kaspi</span>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:auto;opacity:0.7">
-          <path d="M5 12h14M12 5l7 7-7 7"/>
-        </svg>
-      </a>
-
-      <p class="donate-note">
-        Получатель: <strong style="color:rgba(255,255,255,0.7)">Асель (мама Жансель)</strong> · Любая сумма важна · Спасибо вам 🤍
-      </p>
-    </div>
   </div>
 </div>
 
