@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Помогите Жансель сделать первый шаг</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <span class="hero-badge">Сбор средств · Жансель, 14 лет</span>
+  <h1>Что значит для вас<br><em>100, 500 или 1000</em> тенге?</h1>
+  <p class="hero-sub">Для Жансель — это шанс встать на ноги и начать ходить.</p>
+
+  <!-- Главное фото -->
+  <div class="photo-frame">
+    <div class="photo-placeholder">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="3" y="3" width="18" height="18" rx="3"/>
+        <circle cx="8.5" cy="8.5" r="1.5"/>
+        <path d="M21 15l-5-5L5 21"/>
+      </svg>
+      <span>Фото Жансель</span>
+    </div>
+    <div class="photo-tag">Жансель · Актобе · 14 лет</div>
+  </div>
+
+  <div class="scroll-hint">
+    <span>читать историю</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 5v14M5 12l7 7 7-7"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ── ИСТОРИЯ ── -->
+<section class="section">
+  <p class="section-label">История</p>
+  <h2>Она мечтает просто<br>выйти на улицу</h2>
+
+  <div class="story-text">
+    <p>Сейчас я рядом с Жансель. Ей 14 лет. Она из Актобе. Она очень <strong>светлая девочка</strong> — любит общаться, смеяться. Мечтает гулять с друзьями, ходить в школу, жить как все подростки.</p>
+    <p>Но сейчас ей тяжело даже просто идти. У Жансель серьёзная проблема с тазобедренными суставами. Из-за этого каждый шаг даётся с болью. Иногда она вообще не может ходить. Поэтому большую часть времени она проводит дома.</p>
+  </div>
+
+  <div class="pull-quote">
+    «Представьте, что вы хотите выйти на улицу, но ваше тело не даёт вам этого сделать. Вот так живёт Жансель.»
+  </div>
+
+  <!-- Фото-сетка -->
+  <div class="photo-grid">
+    <div class="photo-grid-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="3" y="3" width="18" height="18" rx="3"/>
+        <circle cx="8.5" cy="8.5" r="1.5"/>
+        <path d="M21 15l-5-5L5 21"/>
+      </svg>
+      <span>Фото</span>
+    </div>
+    <div class="photo-grid-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="3" y="3" width="18" height="18" rx="3"/>
+        <circle cx="8.5" cy="8.5" r="1.5"/>
+        <path d="M21 15l-5-5L5 21"/>
+      </svg>
+      <span>Фото</span>
+    </div>
+  </div>
+
+  <div class="story-text">
+    <p>Но у неё есть <strong>шанс</strong>. Врачи в США готовы провести операцию. После неё Жансель сможет ходить. Сможет вернуться к обычной жизни. Сможет найти друзей и снова почувствовать свободу.</p>
+    <p>Нам нужно собрать <strong>30 000 000 тенге</strong> как можно скорее. Каждая копейка важна. Даже репост этого поста — это уже помощь.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── ПРОГРЕСС И ДОНАТ ── -->
+<div style="padding: 0 16px; max-width: 720px; margin: 0 auto;">
+  <div class="progress-block">
+    <p class="progress-label">Сбор средств</p>
+    <h2 class="progress-title">Помогите Жансель<br>сделать первый шаг <span class="heart-icon">🙏</span></h2>
+
+    <div class="amounts">
+      <div class="amount-item">
+        <span class="amount-value collected">500 000 ₸</span>
+        <span class="amount-sub">Собрано</span>
+      </div>
+      <div class="amount-item">
+        <span class="amount-value">30 000 000 ₸</span>
+        <span class="amount-sub">Цель сбора</span>
+      </div>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-bar-fill" id="progressBar"></div>
+    </div>
+    <p class="percent">1.67% от цели собрано — продолжаем!</p>
+
+    <!-- Карточка доната -->
+    <div class="donate-card">
+      <h3>Перевести прямо сейчас</h3>
+
+      <!-- Выбор суммы -->
+      <p style="font-size:0.78rem;color:rgba(255,255,255,0.5);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">Выберите сумму</p>
+      <div class="amount-pills">
+        <button class="pill" onclick="selectAmount(1000)">1 000 ₸</button>
+        <button class="pill" onclick="selectAmount(5000)">5 000 ₸</button>
+        <button class="pill" onclick="selectAmount(10000)">10 000 ₸</button>
+        <button class="pill pill-other" onclick="selectCustom()">Другая сумма</button>
+      </div>
+      <div id="customWrap" style="display:none; margin-bottom:16px;">
+        <input id="customInput" type="number" placeholder="Введите сумму в тенге" oninput="updateCustom(this.value)">
+      </div>
+
+      <!-- Кнопка Kaspi -->
+      <a id="kaspiBtn" href="https://kaspi.kz/transfers/send/?phone=87014329445" target="_blank" class="kaspi-big-btn">
+        <div class="kaspi-icon">K</div>
+        <span id="kaspiBtnText">Перевести через Kaspi</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:auto;opacity:0.7">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+
+      <!-- Разделитель -->
+      <div style="display:flex;align-items:center;gap:10px;margin:16px 0;">
+        <div style="flex:1;height:1px;background:rgba(255,255,255,0.1)"></div>
+        <span style="font-size:0.75rem;color:rgba(255,255,255,0.3)">или вручную</span>
+        <div style="flex:1;height:1px;background:rgba(255,255,255,0.1)"></div>
+      </div>
+
+      <!-- Номер карты -->
+      <div class="kaspi-row" onclick="copyText('4400430292527204', 'Номер карты скопирован!')">
+        <div class="kaspi-icon">K</div>
+        <div class="kaspi-info">
+          <p class="k-label">Kaspi · Номер карты</p>
+          <p class="k-value">4400 4302 9252 7204</p>
+        </div>
+        <button class="copy-btn">Копировать</button>
+      </div>
+
+      <!-- Номер телефона -->
+      <div class="kaspi-row" onclick="copyText('87014329445', 'Номер телефона скопирован!')">
+        <div class="kaspi-icon">K</div>
+        <div class="kaspi-info">
+          <p class="k-label">Kaspi · Номер телефона</p>
+          <p class="k-value">8 701 432 94 45</p>
+        </div>
+        <button class="copy-btn">Копировать</button>
+      </div>
+
+      <p class="donate-note">
+        Получатель: <strong style="color:rgba(255,255,255,0.7)">Асель (мама Жансель)</strong> · Любая сумма важна · Спасибо вам 🤍
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- ── РЕПОСТ ── -->
+<div class="share-section" style="padding-top: 60px;">
+  <h3>Не можете помочь деньгами?</h3>
+  <p>Сделайте репост — это тоже шаг для Жансель. Чем больше людей узнают о ней, тем быстрее мы соберём нужную сумму.</p>
+  <button class="share-btn" onclick="shareStory()">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <circle cx="18" cy="5" r="3"/>
+      <circle cx="6" cy="12" r="3"/>
+      <circle cx="18" cy="19" r="3"/>
+      <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+      <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+    </svg>
+    Поделиться историей
+  </button>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>Сбор для Жансель · Актобе, Казахстан</p>
+  <p>По всем вопросам: <a href="tel:87014329445">8 701 432 94 45</a> (Асель, мама)</p>
+  <p style="margin-top:8px;">Любая помощь — это шаг для Жансель 🙏</p>
+</footer>
+
+<!-- Toast уведомление -->
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
